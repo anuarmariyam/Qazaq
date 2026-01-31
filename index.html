@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Қазіргі қазақ фильмдеріндегі сөйлеу тілінің көркемдік және ұлттық ерекшеліктері</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Қазақ әріптері бар, әдемі қаріп -->
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">ҚК</div>
+      <div class="brandText">
+        <div class="title">
+          Қазіргі қазақ фильмдеріндегі сөйлеу тілінің көркемдік және ұлттық ерекшеліктері
+        </div>
+        <div class="subtitle">
+          Сөз тіркестерінің каталогы.
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO SEARCH -->
+    <section class="hero">
+      <div class="heroLeft">
+        <h1>Іздеу</h1>
+        <p class="heroHint">
+          Бір сөзді немесе толық сөз тіркесін енгізіңіз. Жүйе ішінара сәйкестікті де табады.
+        </p>
+
+        <div class="searchBox">
+          <div class="searchRow">
+            <input id="q" class="searchInput" type="text"
+              placeholder="Мысалы: аруақ, құда, «Аруақтарымыз бізбен!», «Ананың көңілі қызында»" />
+            <button id="btnSearch" class="btn primary" type="button">Іздеу</button>
+            <button id="btnClear" class="btn ghost" type="button">Тазалау</button>
+          </div>
+
+          <div class="filtersRow">
+            <div class="field">
+              <label for="film">Фильм</label>
+              <select id="film"></select>
+            </div>
+
+            <div class="field">
+              <label for="cat">Категория</label>
+              <select id="cat"></select>
+            </div>
+
+            <div class="field">
+              <label for="quick">Жылдам таңдау</label>
+              <select id="quick">
+                <option value="">— Фразаны таңдаңыз —</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="metaLine" id="metaLine"></div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="results">
+      <div class="sectionTitle">
+        <h2>Нәтижелер</h2>
+        <div class="count" id="count"></div>
+      </div>
+
+      <div id="resultsGrid" class="grid"></div>
+
+      <div id="empty" class="empty hidden">
+        <div class="emptyTitle">Нәтиже табылмады</div>
+        <div class="emptyText">Басқа сөз/фраза енгізіп көріңіз немесе төмендегі “Жылдам таңдау” тізімін қолданыңыз.</div>
+      </div>
+    </section>
+
+    <!-- FILMS -->
+    <section class="films">
+      <h2>Қолданылған фильмдер</h2>
+
+      <div class="filmGrid">
+        <article class="filmCard">
+          <!-- Постерді өзің қоясың: assets/jauzhurek.jpg -->
+          <img class="poster" src="https://cms.kinosan.mn/uploads/movie/0901ba6f7fec3fb6d6564b0650428897454f98d1.jpg" alt="Жаужүрек мың бала постері" />
+          <div class="filmInfo">
+            <div class="filmName">Жаужүрек мың бала</div>
+            <div class="filmTags">
+              Фильм қазақ халқының жоңғарларға қарсы күресінде Сартай батыр бастаған мың жас сарбаздың елін қорғаған тарихи ерлігін суреттейді.
+            </div>
+            <p class="filmDesc">
+              Туынды тарихи кезеңді бейнелей отырып, әскери атауларды, ерлікке үндеу мәнді тұрақты тіркестерді,
+              рухани-танымдық ұғымдарды (аруақ, орда, барымта т.б.) мол қолданады; сөйлеу тілі ұлттық тарихи жадыны
+              жеткізу құралы ретінде көрінеді.
+            </p>
+          </div>
+        </article>
+
+        <article class="filmCard">
+          <!-- Постерді өзің қоясың: assets/kulpash.jpg -->
+          <img class="poster" src="https://osken-onir.kz/uploads/posts/2022-12/medium/1670219952_6208955cac60cdfa3598b0f5b932c5.jpg" alt="Күлпаш постері" />
+          <div class="filmInfo">
+            <div class="filmName">Күлпаш</div>
+            <div class="filmTags">
+              «Зың-зың Күлпәш» – ауыл тұрғындарының тұрмысындағы күлкілі оқиғаларды бейнелейтін комедиялық сериал.
+            </div>
+            <p class="filmDesc">
+              Диалогтарда туыстық атаулар, ізет формалары, отбасылық құндылықтарды бекітетін нақыл сөздер жиі ұшырайды.
+              Кейіпкерлердің мінезі мен қарым-қатынасы көбіне сөйлеу этикеті арқылы ашылады, ал көркемдік бояу метафора
+              және мақал-мәтелдермен күшейеді.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © Қазақ кино тілі жобасы
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
